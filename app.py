@@ -1,5 +1,5 @@
 import streamlit as st
-from chatbot_backend import CollegeChatbot
+from chatbot_backend import chatbot_backend
 
 st.set_page_config(page_title="AI College Enquiry Chatbot", page_icon="🎓", layout="centered")
 
